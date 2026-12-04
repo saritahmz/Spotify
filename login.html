@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Entrar - Spotify</title>
+  <link rel="shortcut icon" href="imagens/favicon.png" type="image/x-icon">
+  <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+  <main class="login-page">
+    <section class="login-visual">
+      <a href="index.html" class="logo-link">
+        <img src="imagens/spotify.svg" alt="Spotify" class="logo">
+      </a>
+      <div class="visual-content">
+        <span class="tag">SPOTIFY</span>
+        <h1>Suas músicas.<br><strong>Do seu jeito.</strong></h1>
+        <p>Entre na sua conta e continue ouvindo suas músicas favoritas.</p>
+        <div class="sound-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+    </section>
+
+    <section class="login-area">
+      <div class="login-card">
+        <div class="mobile-logo"><img src="imagens/spotify.svg" alt="Spotify"></div>
+        <p class="small-title">BEM-VINDO DE VOLTA</p>
+        <h2>Entrar na sua conta</h2>
+        <p class="subtitle">Digite seus dados para continuar.</p>
+
+        <form onsubmit="event.preventDefault(); fazerLogin();">
+          <div class="campo">
+            <label for="usuario">Usuário</label>
+            <input type="text" id="usuario" placeholder="Digite seu usuário" autocomplete="username">
+          </div>
+
+          <div class="campo">
+            <label for="senha">Senha</label>
+            <input type="password" id="senha" placeholder="Digite sua senha" autocomplete="current-password">
+          </div>
+
+          <div class="opcoes">
+            <label><input type="checkbox"> Lembrar de mim</label>
+            <a href="#" onclick="alert('Função de recuperação de senha demonstrativa.'); return false;">Esqueci minha senha</a>
+          </div>
+
+          <button type="submit" class="btn-login">Entrar</button>
+          <p id="mensagem"></p>
+        </form>
+
+        <div class="divider"><span>ou</span></div>
+        <p class="cadastro">Ainda não tem uma conta? <a href="https://www.spotify.com/br/signup/" target="_blank">Inscreva-se</a></p>
+        <a class="voltar" href="index.html">← Voltar para o início</a>
+      </div>
+    </section>
+  </main>
+  <script src="js/login.js"></script>
+</body>
+</html>
